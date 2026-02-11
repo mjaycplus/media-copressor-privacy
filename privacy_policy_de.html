@@ -99,7 +99,8 @@
             <li><strong>Was:</strong> GPS-Koordinaten aus den Metadaten Ihrer Fotos (EXIF-Daten)</li>
             <li><strong>Warum:</strong> Um Fotos nach Standort zu organisieren (Stadt, Land)</li>
             <li><strong>Wohin:</strong> Gesendet an OpenStreetMap Nominatim API (<a href="https://nominatim.openstreetmap.org">https://nominatim.openstreetmap.org</a>) für Reverse Geocoding</li>
-            <li><strong>Wie:</strong> Eine Anfrage pro Foto, ratenbegrenzt auf 1 Anfrage/Sekunde</li>
+            <li><strong>Wie:</strong> Lokal gecacht um Anfragen zu minimieren. Nur eindeutige Koordinaten werden abgefragt. Ratenbegrenzt zur Einhaltung der Nominatim Fair Use Policy (max. 1 Anfrage/Sekunde).</li>
+            <li><strong>IP-Adresse:</strong> Die IP-Adresse Ihres Geräts wird aus technischen Gründen an Nominatim-Server übertragen. Diese IP-Adresse kann von der OpenStreetMap Foundation protokolliert werden.</li>
             <li><strong>Drittanbieter:</strong> OpenStreetMap Foundation (siehe deren <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">Datenschutzrichtlinie</a>)</li>
             <li><strong>Opt-Out:</strong> Verwenden Sie die GPS-Sortierungsfunktion nicht</li>
         </ul>
@@ -150,7 +151,7 @@
                     <td>OpenStreetMap</td>
                     <td>GPS-Koordinaten, IP-Adresse</td>
                     <td>Reverse Geocoding für GPS-Sortierung</td>
-                    <td><a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">Link</a></td>
+                    <td><a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank">OpenStreetMap Datenschutz</a></td>
                 </tr>
             </tbody>
         </table>
@@ -188,9 +189,10 @@
         <h2>8. Sicherheit</h2>
         <p>Wir implementieren Sicherheitsmaßnahmen zum Schutz Ihrer Daten:</p>
         <ul>
-            <li>Alle Daten werden lokal gespeichert (von Android verschlüsselt)</li>
+            <li>Alle Daten werden im internen App-Speicher Ihres Geräts gespeichert. Gerätesicherheitsfunktionen (Android-Datenverschlüsselung auf kompatiblen Geräten) können zusätzlichen Schutz bieten.</li>
             <li>HTTPS für alle Netzwerkanfragen (OpenStreetMap API)</li>
             <li>Keine Cloud-Speicherung Ihrer Mediendateien</li>
+            <li>Keine Übertragung Ihrer Fotos/Videos an externe Server</li>
         </ul>
         <p>Jedoch ist keine Methode zu 100% sicher. Nutzung auf eigenes Risiko.</p>
     </div>
@@ -207,8 +209,10 @@
 
     <div class="section">
         <h2>10. Kontakt</h2>
-        <p>Wenn Sie Fragen zu dieser Datenschutzerklärung haben:</p>
+        <p>Wenn Sie Fragen zu dieser Datenschutzerklärung haben oder Ihre Datenschutzrechte ausüben möchten:</p>
+        <p><strong>Verantwortliche Stelle:</strong> Mjay Software Development</p>
         <p><strong>E-Mail:</strong> support@mjay-mediacompressor.com</p>
+        <p><em>Hinweis: Für vollständige DSGVO-Konformität sollte eine postalische Adresse angegeben werden. Diese wird vor der öffentlichen Veröffentlichung ergänzt.</em></p>
     </div>
 
     <div class="section">
